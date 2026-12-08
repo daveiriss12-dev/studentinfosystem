@@ -2813,6 +2813,8 @@ searchField.setText(null);
         return icon;
     }
     
+    // Update Test
+    
     /**
      * @param args the command line arguments
      */
