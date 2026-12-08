@@ -2132,7 +2132,7 @@ public class Home extends javax.swing.JFrame {
         }
     }//GEN-LAST:event_jButton27ActionPerformed
 
-    // Clear button for Grades tab
+    // Clear button for Grades tab.
     private void jButton26ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton26ActionPerformed
         clearGrades();
     }//GEN-LAST:event_jButton26ActionPerformed
